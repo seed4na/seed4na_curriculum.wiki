@@ -4,7 +4,7 @@
 
 ## SEED4NA Curriculum
 
-### Spatial Data Infrastructures
+**Spatial Data Infrastructures**
 
 * SDI Governance
 * SDI Assessment
