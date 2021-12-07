@@ -1,5 +1,4 @@
 ## Description
-
 SDI Governance deals with
 
 ## Learning outcomes
@@ -14,7 +13,6 @@ SDI Governance deals with
 
 
 ## Teaching activities
-
 ### What is governance
 
 ### Governance mechanisms
