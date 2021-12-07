@@ -6,7 +6,7 @@
 
 **Spatial Data Infrastructures**
 
-* SDI Governance
+* [SDI Governance](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-Governance)
 * SDI Assessment
 * SDI Funding
 * SDI in Practice
