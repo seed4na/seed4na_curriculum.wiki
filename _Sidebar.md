@@ -2,13 +2,13 @@
 
 ## ### SEED4NA Curriculum
 
-[About the project](http://seed4na.eu/)
+> [About the project](http://seed4na.eu/)
 
 ### Spatial Data Infrastructures
 
-SDI Governance
-SDI Assessment
-SDI Funding
-SDI in Practice
-Metadata
-Web services
+* SDI Governance
+* SDI Assessment
+* SDI Funding
+* SDI in Practice
+* Metadata
+* Web services
