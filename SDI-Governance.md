@@ -20,7 +20,16 @@ Governance can be facilitated through the use of appropriate instruments which e
 
 ## Teaching activities
 ### What is governance
-* **Reading prior to class**: Students have to read the 2 018 Article ‘Governance of national spatial data infrastructures in Europe’
+* **Research on SDI Governance: preparatory reading and 1-minute summary**
+Prior to the main teaching session, students are invited to read the 2018 article on SDI Governance by Crompvoets, Vancauwenberghe, Ho, Masser and de Vries. This article reviews the governance of national SDIs in Europe before, during and after the adoption of the European INSPIRE Directive, which aimed to establish an infrastructure for spatial information in the European community. The analysis is based on a governance instruments approach as introduced by public administration researchers to analyse coordination and governance in the public sector. The study provides examples of six sets of governance instruments in the governance of national SDIs in Europe: collective decision-making structures, strategic management, allocation of tasks and responsibilities, creation of markets, inter-organizational culture and knowledge management, and regulation and formalization of the infrastructure.
+A set of questions is provided allowing students to test themselves whether they understood the key elements of the paper. Students should be able to summarize the paper in 1 minute:
+`What is SDI governance?`
+`How are European countries dealing with the governance of SDIs?`
+`What are the key trends in the governance of SDIs in Europe?`
+`What is the impact of the INSPIRE Directive on the governance of SDIs at the national level?`
+At the start of the teaching session, students are asked whether they did read the paper and to what extent they were able to provide an answer to the proposed questions. Students are invited to read the paper again and redo the 1-minute summary exercise after the course.
+
+
 * **Demonstration**: Lecturer presents an example of governance (and governance structures) in society
 * **Student Presentations**: Students have to explain the governance of another real example of governance in society
 
@@ -31,9 +40,12 @@ During this teaching activity, a demonstration is provided of what SDI Governanc
 ![](https://github.com/LisLacKUL/mesimages/blob/main/test.png)
 After the teacher provides a very short explanation of the key elements of these organizational charts, one more example of an organizational chart is presented. This should be the country/SDI the students are most familiar with (in case there is one single SDI most students know well) or a country/SDI with a well-described and easy to understand organizational chart. 
 The example below shows the organizational chart of the SDI/INSPIRE implementation in Greece, and can be used for this teaching practice. Students will be divided into smaller groups, and have to jointly think and brainstorm on three main questions:
-> * What do you see in this picture? 				
-> * Which elements do you recognize? 				
-> * What does the complete picture show?
+`What do you see in this picture?`				
+`Which elements do you recognize?`				
+`What does the complete picture show?`
 
+![](https://github.com/LisLacKUL/mesimages/blob/main/brainstorm2.png)
+
+After a 5-minute brainstorming session, the groups will be asked to name the different elements/components they were able to discover in the picture. The aim is to develop a long list of elements, based on the elements/components proposed by the different groups. In the following teaching activities, the teacher will refer to this list when particular elements are addressed (e.g. in the short lectures).
 
 * **Assignment**: Students need to make an assessment of the SDI governance and governance structure of a particular country, including recommendations on how the governance can be improved
