@@ -26,5 +26,14 @@ Governance can be facilitated through the use of appropriate instruments which e
 
 ### Governance mechanisms
 * **Lecture**: Lecturer explains the different SDI governance instruments and how they are related to each other 
-* **Brainstorm**: Students have to brainstorm in smaller groups on a series of governance measures to address governance problems
+* **Brainstorm**
+During this teaching activity, a demonstration is provided of what SDI Governance is about. First, students are provided with an overview of the organizational charts of different SDI implementations. Students are asked to briefly describe what they see and also if they are able to recognize the different countries shown.
+![](https://github.com/LisLacKUL/mesimages/blob/main/test.png)
+After the teacher provides a very short explanation of the key elements of these organizational charts, one more example of an organizational chart is presented. This should be the country/SDI the students are most familiar with (in case there is one single SDI most students know well) or a country/SDI with a well-described and easy to understand organizational chart. 
+The example below shows the organizational chart of the SDI/INSPIRE implementation in Greece, and can be used for this teaching practice. Students will be divided into smaller groups, and have to jointly think and brainstorm on three main questions:
+> * What do you see in this picture? 				
+> * Which elements do you recognize? 				
+> * What does the complete picture show?
+
+
 * **Assignment**: Students need to make an assessment of the SDI governance and governance structure of a particular country, including recommendations on how the governance can be improved
