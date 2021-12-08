@@ -13,6 +13,5 @@ SDI and data policies is about
 
 
 ## Teaching activities
-### What is assessment
+### What is SDI and data policies
 
-### SDI Assessments
