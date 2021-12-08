@@ -6,11 +6,11 @@ Governance can be facilitated through the use of appropriate instruments which e
 
 ## Learning outcomes
 
-* Design an effective governance structure for a national SDI.
-* Discuss the governance structure in place of a particular country.
-* Explain what SDI governance is and why it is important in the development and implementation of SDIs.
-* Explain the different instruments for SDI governance.
-* Learning outcome 5: Provide examples of existing SDI governance instruments.
+* Explain what SDI governance is and why it is important in the development and implementation of SDIs
+* Discuss the governance structure in place of a particular country
+* Explain the different instruments for SDI governance
+* Provide examples of existing SDI governance instruments
+* Design an effective governance structure for a national SDI
 ## Teaching material
 * **Presentation on the basics of SDI Governance**: this presentation consists of a series of slides on 1) what SDI governance is (definitions and key concepts), 2) why SDI governance is important and 3) how SDI governance can be realized. 
 
