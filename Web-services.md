@@ -15,10 +15,12 @@ Topic are
 
 ## Teaching activities
 
-### Learning unit 1 - TITLE
-* **Activity 1.1 - TITLE**: Description
+### Learning unit 1 - Web services in action
+* **Activity 1.1 - TITLE**: Use case
 
-* **Activity 1.1 - TITLE**: Description
+**@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_06_Lecture_Web_services.html#/4
+
+* **Activity 1.2 - TITLE**: Description
 
 ### Learning unit 2 - TITLE
 * **Activity 2.1 - TITLE**: Description
