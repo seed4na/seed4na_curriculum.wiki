@@ -19,6 +19,15 @@ In the past twenty years, many different SDI assessment frameworks have been dev
 
 
 ## Teaching activities
+
+### Learning unit 1 - What is SDI performance?
+
+### Learning unit 2 - SDI performance management: why?
+
+### Learning unit 3 - Span of SDI performance
+
+### Learning unit 4 - Depth of SDI performance
+
 * **Introduction exercise**:
 Using http://opendatabarometer.org/ (home page) and https://index.okfn.org/ (“places’ or ‘compare countries’) students are asked to answer the following questions: `1) Who is leading?` `2) How is your country doing?` `3) What does this all mean (e.g. leading in what?)?` `4) Where’s the ‘spatial’ component?`
 
