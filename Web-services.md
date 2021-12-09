@@ -36,7 +36,7 @@ Topic are
 
 * **Activity 3.2 - TITLE**: Description
 
-### Learning unit 4 - TITLE
+### Learning unit 4 - Catalogue services
 * **Activity 4.1 - TITLE**: Description
 
 * **Activity 4.2 - TITLE**: Description
