@@ -32,7 +32,8 @@ At the start of the teaching session, students are asked whether they did read t
 * **Governance in Practice: example and asking questions**: 
 The teaching session itself starts with an example of governance in practice, to illustrate that governance is an issue that is relevant in many areas of society. The selected example should be easy to understand by the students and very close to their interest. The teacher will provide some illustrations and documentations on this example, such as pictures, journal articles, short videos, etc. Students will be asked to explain what the presented pictures, articles, videos, etc. are about. 
 The current COVID-19 pandemic might be used as an example to demonstrate both the importance of governance and the challenges in implementing governance. Pictures could be shown of the main people involved in the design and implementation of the national policy/strategy, articles could be presented of key governance challenges, etc. 
-![](https://github.com/LisLacKUL/mesimages/blob/main/Discussion1.png)![](https://github.com/LisLacKUL/mesimages/blob/main/Discussion2.png)
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/Discussion1.png" width="500" height="600">
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/Discussion2.png" width="500" height="600">
 
 In addition, soccer (or other sports) teams can be used as an example. A picture of the team can be shown as an introduction, followed by pictures of the coach of the team, the captain of the team, the goalkeeper etc. Students will be asked who each of these persons are, what is their precise role in the team, etc. In addition, some illustrations can be given of the importance of tactics, training sessions, etc. Each of these elements are dealing with governance.
 The focus of these examples will be on showing that governance is an issue in situations with different actors that are (inter)dependent on each other. This applies to different areas of society, also including SDI
@@ -41,7 +42,9 @@ The focus of these examples will be on showing that governance is an issue in si
 * **Demonstration**: In this teaching activity, the teacher will demonstrate the importance of SDI governance in a particular setting, and show how a lack of governance could result in different problems. The example used should be well-documented and easy to understand by the students, but should also demonstrate various governance problems.
 
 The example used in the implemented teaching practice is the management of address data in Belgium. The example starts with showing the key actors involved in the creation, management, sharing and use of address data in Belgium.
-![](https://github.com/LisLacKUL/mesimages/blob/main/demonstration1.png)
+
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/demonstration1.png" width="1452" height="828">
+
 The teacher will briefly list the different actors and explain their precise role. A detailed explanation is not required, it’s rather about demonstrating that many different actors in different domains and at different levels are involved.
 After this introduction, the teacher will explain how a lack of governance resulted in a series of governance problems:
 `Duplications: huge number of different address data sets (even within organizations) `
@@ -52,16 +55,16 @@ After this introduction, the teacher will explain how a lack of governance resul
 Each of these problems will be further explained and illustrated, e.g. showing the different address data sets in place, the different data formats, etc. Optionally, the teacher could also introduce and briefly explain the solution to these governance problems, through the creation of a reference address database.
 
 * **Student Presentations- breakout discussions**: This learning activity consists of discussions in smaller groups on the design of a national SDI governance approach. Students are presented a case where the Minister responsible for SDI in a particular country would like to have all the data in their country and their metadata to be compliant with common national standards, in order to avoid the problems introduced in the previous teaching activity. Students are given 10’ to discuss in smaller groups on possible actions to achieve this. 
-![](https://github.com/LisLacKUL/mesimages/blob/main/Breaktrough1.png)
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/Breaktrough1.png" width="500" height="500">
 
 After the discussions in smaller groups, each group will be asked to suggest 1 action. Based on the input provided by the different groups, the teacher will create a list of actions. The teacher will structure and present the suggested actions in such a way that they are in line with the six main sets of governance instruments. In case one of these six categories/sets is not mentioned, the teacher will add them.
 ### Governance mechanisms
 * **Lecture**: In this teaching activity, the teacher will introduce and explain the six categories of SDI governance instruments: collective decision making, strategic management, allocation of tasks and responsibilities, creation of markers, interorganizational knowledge and culture sharing and regulating and formalizing the infrastructure. For each category, a short description and explanation will be given, in terms of the main aim, the related instruments and key trends related to the instrument. The six instruments are also central in the journal article used in the first teaching activity.  Examples will be provided on how these different instruments have been implemented in different countries. For governance through strategic management, different national SDI strategies could be presented. 
-![](https://github.com/LisLacKUL/mesimages/blob/main/Lecture1.png)
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/Lecture1.png" width="1000" height="500">
 
 * **Brainstorm**
 During this teaching activity, a demonstration is provided of what SDI Governance is about. First, students are provided with an overview of the organizational charts of different SDI implementations. Students are asked to briefly describe what they see and also if they are able to recognize the different countries shown.
-![](https://github.com/LisLacKUL/mesimages/blob/main/test.png)
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/test.png" width="800" height="500">
 
 After the teacher provides a very short explanation of the key elements of these organizational charts, one more example of an organizational chart is presented. This should be the country/SDI the students are most familiar with (in case there is one single SDI most students know well) or a country/SDI with a well-described and easy to understand organizational chart. 
 The example below shows the organizational chart of the SDI/INSPIRE implementation in Greece, and can be used for this teaching practice. Students will be divided into smaller groups, and have to jointly think and brainstorm on three main questions:
@@ -69,13 +72,13 @@ The example below shows the organizational chart of the SDI/INSPIRE implementati
 `Which elements do you recognize?`				
 `What does the complete picture show?`
 
-![](https://github.com/LisLacKUL/mesimages/blob/main/brainstorm2.png)
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/brainstorm2.png" width="600" height="500">
 
 After a 5-minute brainstorming session, the groups will be asked to name the different elements/components they were able to discover in the picture. The aim is to develop a long list of elements, based on the elements/components proposed by the different groups. In the following teaching activities, the teacher will refer to this list when particular elements are addressed (e.g. in the short lectures).
 
 * **Assignment**: The final teaching activity consists of an exercise to be executed by the students after the teaching session. In this exercise, students should collect evidence of the different governance instruments for their own country (or for a country assigned to them) and prepare an assessment of the governance model of this country.
 At the end of the session, the activity will be introduced by the teacher. A simple way to introduce the exercise is by just presenting the key elements to be investigated in one slide. A more advanced manner could be by also preparing and providing a template to be used for collecting the information and reporting. 
-![](https://github.com/LisLacKUL/mesimages/blob/main/Breaktrough2.png)
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/Breaktrough2.png" width="700" height="500">
 
 It should be noticed that this exercise can be implemented in different ways: 
 `as an individual exercise versus group work`
