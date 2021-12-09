@@ -1,5 +1,11 @@
 ## Description
-SDI and data policies is about legal frameworks on SDIs, open data, data ecosystems and arrangements for sharing
+SDI and data policies is about legal frameworks on SDIs, open data, data ecosystems and arrangements for sharing.
+* **Legal Framework**
+
+A good legal framework is vital for the development of a well-functioning Spatial Data Infrastructure (SDI). What constitutes a good legal framework is, however, not easy to define. For an SDI, the set of laws and regulations can be very wide and diverse, involving rules on data, coordination, standards, funding, etc. Moreover, these rules and regulations can take many different forms: `legal acts adopted by parliament`, `executive orders or decisions,` `cooperation agreements`, `memoranda of understanding`, `bilateral arrangements`` etc`.
+
+<img src="https://github.com/LisLacKUL/mesimages/blob/main/Datapolicies1.PNG" width="500" height="500">
+
 
 ## Learning outcomes
 
@@ -13,7 +19,7 @@ SDI and data policies is about legal frameworks on SDIs, open data, data ecosyst
 
 
 ## Teaching material
-* Material 1
+* **Article** : Craglia, M., & Masser, I. (1997). A European policy framework for geographic information. Computers, environment and urban systems, 21(6), 393-406.
 * Material 2
 
 
