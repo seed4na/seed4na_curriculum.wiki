@@ -19,7 +19,7 @@ Governance can be facilitated through the use of appropriate instruments which e
 * **Illustrations and documentations** of governance challenges and approaches in other domains of society, e.g. sports, policy, businesses, etc. An example of these are the national strategies and responses to deal with the COVID-19 pandemic, which contain various aspects of governance, coordination and collaboration. Another example are different approaches and strategies for coordinating the actions of different players in a soccer team. 
 
 ## Teaching activities
-### Learning unit 1 - What is governance
+### Learning unit 1 - What is governance?
 * **Activity 1.1 - Research on SDI Governance: preparatory reading and 1-minute summary**: 
 Prior to the main teaching session, students are invited to read the 2018 article on SDI Governance by Crompvoets, Vancauwenberghe, Ho, Masser and de Vries. This article reviews the governance of national SDIs in Europe before, during and after the adoption of the European INSPIRE Directive, which aimed to establish an infrastructure for spatial information in the European community. The analysis is based on a governance instruments approach as introduced by public administration researchers to analyse coordination and governance in the public sector. The study provides examples of six sets of governance instruments in the governance of national SDIs in Europe: collective decision-making structures, strategic management, allocation of tasks and responsibilities, creation of markets, inter-organizational culture and knowledge management, and regulation and formalization of the infrastructure.
 A set of questions is provided allowing students to test themselves whether they understood the key elements of the paper. Students should be able to summarize the paper in 1 minute:
@@ -38,8 +38,8 @@ The current COVID-19 pandemic might be used as an example to demonstrate both th
 In addition, soccer (or other sports) teams can be used as an example. A picture of the team can be shown as an introduction, followed by pictures of the coach of the team, the captain of the team, the goalkeeper etc. Students will be asked who each of these persons are, what is their precise role in the team, etc. In addition, some illustrations can be given of the importance of tactics, training sessions, etc. Each of these elements are dealing with governance.
 The focus of these examples will be on showing that governance is an issue in situations with different actors that are (inter)dependent on each other. This applies to different areas of society, also including SDI
 
-
-* **Activity 1.3 - Demonstration**: In this teaching activity, the teacher will demonstrate the importance of SDI governance in a particular setting, and show how a lack of governance could result in different problems. The example used should be well-documented and easy to understand by the students, but should also demonstrate various governance problems.
+### Learning unit 2 - SDI Governance: what and why?
+* **Activity 2.1 - Demonstration**: In this teaching activity, the teacher will demonstrate the importance of SDI governance in a particular setting, and show how a lack of governance could result in different problems. The example used should be well-documented and easy to understand by the students, but should also demonstrate various governance problems.
 
 The example used in the implemented teaching practice is the management of address data in Belgium. The example starts with showing the key actors involved in the creation, management, sharing and use of address data in Belgium.
 
@@ -54,15 +54,15 @@ After this introduction, the teacher will explain how a lack of governance resul
 
 Each of these problems will be further explained and illustrated, e.g. showing the different address data sets in place, the different data formats, etc. Optionally, the teacher could also introduce and briefly explain the solution to these governance problems, through the creation of a reference address database.
 
-* **Activity 1.4 - Student Presentations- breakout discussions**: This learning activity consists of discussions in smaller groups on the design of a national SDI governance approach. Students are presented a case where the Minister responsible for SDI in a particular country would like to have all the data in their country and their metadata to be compliant with common national standards, in order to avoid the problems introduced in the previous teaching activity. Students are given 10’ to discuss in smaller groups on possible actions to achieve this. 
+* **Activity 2.2 - Student Presentations- breakout discussions**: This learning activity consists of discussions in smaller groups on the design of a national SDI governance approach. Students are presented a case where the Minister responsible for SDI in a particular country would like to have all the data in their country and their metadata to be compliant with common national standards, in order to avoid the problems introduced in the previous teaching activity. Students are given 10’ to discuss in smaller groups on possible actions to achieve this. 
 <img src="https://github.com/LisLacKUL/mesimages/blob/main/Breaktrough1.png" width="500" height="500">
 
 After the discussions in smaller groups, each group will be asked to suggest 1 action. Based on the input provided by the different groups, the teacher will create a list of actions. The teacher will structure and present the suggested actions in such a way that they are in line with the six main sets of governance instruments. In case one of these six categories/sets is not mentioned, the teacher will add them.
-### Learning unit 2 - Governance mechanisms
-* **Activity 2.1 - Lecture**: In this teaching activity, the teacher will introduce and explain the six categories of SDI governance instruments: collective decision making, strategic management, allocation of tasks and responsibilities, creation of markers, interorganizational knowledge and culture sharing and regulating and formalizing the infrastructure. For each category, a short description and explanation will be given, in terms of the main aim, the related instruments and key trends related to the instrument. The six instruments are also central in the journal article used in the first teaching activity.  Examples will be provided on how these different instruments have been implemented in different countries. For governance through strategic management, different national SDI strategies could be presented. 
+### Learning unit 3 - Governance mechanisms
+* **Activity 3.1 - Lecture**: In this teaching activity, the teacher will introduce and explain the six categories of SDI governance instruments: collective decision making, strategic management, allocation of tasks and responsibilities, creation of markers, interorganizational knowledge and culture sharing and regulating and formalizing the infrastructure. For each category, a short description and explanation will be given, in terms of the main aim, the related instruments and key trends related to the instrument. The six instruments are also central in the journal article used in the first teaching activity.  Examples will be provided on how these different instruments have been implemented in different countries. For governance through strategic management, different national SDI strategies could be presented. 
 <img src="https://github.com/LisLacKUL/mesimages/blob/main/Lecture1.png" width="1000" height="500">
 
-* **Activity 2.2 - Brainstorm**
+* **Activity 3.2 - Brainstorm**
 During this teaching activity, a demonstration is provided of what SDI Governance is about. First, students are provided with an overview of the organizational charts of different SDI implementations. Students are asked to briefly describe what they see and also if they are able to recognize the different countries shown.
 <img src="https://github.com/LisLacKUL/mesimages/blob/main/test.png" width="800" height="500">
 
@@ -76,7 +76,7 @@ The example below shows the organizational chart of the SDI/INSPIRE implementati
 
 After a 5-minute brainstorming session, the groups will be asked to name the different elements/components they were able to discover in the picture. The aim is to develop a long list of elements, based on the elements/components proposed by the different groups. In the following teaching activities, the teacher will refer to this list when particular elements are addressed (e.g. in the short lectures).
 
-* **Activity 2.3 - Assignment**: The final teaching activity consists of an exercise to be executed by the students after the teaching session. In this exercise, students should collect evidence of the different governance instruments for their own country (or for a country assigned to them) and prepare an assessment of the governance model of this country.
+* **Activity 3.3 - Assignment**: The final teaching activity consists of an exercise to be executed by the students after the teaching session. In this exercise, students should collect evidence of the different governance instruments for their own country (or for a country assigned to them) and prepare an assessment of the governance model of this country.
 At the end of the session, the activity will be introduced by the teacher. A simple way to introduce the exercise is by just presenting the key elements to be investigated in one slide. A more advanced manner could be by also preparing and providing a template to be used for collecting the information and reporting. 
 <img src="https://github.com/LisLacKUL/mesimages/blob/main/Breaktrough2.png" width="700" height="500">
 
