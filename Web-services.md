@@ -1,5 +1,13 @@
 ## Description
-Topic are
+
+Network services deal with interfaces in place for sharing, discovering, transforming, viewing and downloading spatial data and/or benefitting from spatial data and associated e-commerce services. 
+
+ Main categories of services :
+* Discovery services (CSW, Catalogue): Allow users to search and find data sets and services based on metadata information;  
+* View services (WMS): Allow to view (i.e. display, navigate, zoom in/out, pan, or overlay ) data sets and display associated metadata;
+* Download services (features WFS, coverages WCS): Allow the creation of an accessible copy of the  spatial data sets (or parts of it);
+* Transformation services (WPS, processing): Allow spatial data sets to be transformed (e.g.: for interoperability). 
+
 
 ## Learning outcomes
 * LO1 
@@ -9,8 +17,13 @@ Topic are
 
 
 ## Teaching material
-* Material 1
-* Material 2
+
+* **Presentation on the basics of services network**: this presentation consists of a series of slides on 1) what services network is (definitions and description of each type of services), 2) Service-oriented architecture (incl. standards) 3) Software to set up network services and 4) services quality (capacity guidelines and tools). 
+
+* **Documentations**: As an example the EU Inspire Directive (EUR-Lex - 32007L0002 - EN - EUR-Lex (europa.eu) and Network Services guidelines published by the European Commission ( https://inspire.ec.europa.eu/document-tags/network-services)  
+
+* **Illustrations** on different types of services and software. An example of these are the different portals implemented by European countries as a consequence of the INSPIRE directive (Example from Romania): http://geoportal.ancpi.ro/geoportal/ ). Another example are different software associated with services types (e.g. for discovery services GDI-DE Testsuite: http://testsuite.gdi-de.org) 
+
 
 
 ## Teaching activities
