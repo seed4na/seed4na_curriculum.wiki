@@ -10,14 +10,19 @@ Network services deal with interfaces in place for sharing, discovering, transfo
 
 
 ## Learning outcomes
-
-* Identify and describe the concepts and main characteristics of web services
-* List and describe the specifications of the OGC standard for web services
-* Identify some examples of WMS/WFS Clients/Servers
+* Identify and describe the concepts and main characteristics of web service
+* Identify the web services needed for a particular use case
+* Perform the connection to existing web services to use the resources exposed by the service
+* Select the web services best fit to expose your own resources
+* Understand how different web services complement each other
 * Identify and describe the performance and capacity guidelines  and some test tools/suites
 
-
 ## Teaching material
+
+* **Articles** : 
+1. Clabby, J. (2003). Web services explained: Solutions and applications for the real world. Prentice Hall ProfessionalKralidis, 
+2. A. T. (2007). Geospatial web services: The evolution of geospatial data infrastructure. In The Geospatial Web (pp. 223-228). Springer, London.
+3. Van den Brink, L., Barnaghi, P., Tandy, J., Atemezing, G., Atkinson, R., Cochrane, B., ... & Janowicz, K. (2019). Best practices for publishing, retrieving, and using spatial data on the web. Semantic Web, 10(1), 95-114.
 
 * **Presentation on the basics of services network**: this presentation consists of a series of slides on 1) what services network is (definitions and description of each type of services), 2) Service-oriented architecture (incl. standards) 3) Software to set up network services and 4) services quality (capacity guidelines and tools). 
 
@@ -33,9 +38,13 @@ Network services deal with interfaces in place for sharing, discovering, transfo
 * **Activity 1.1 - Use case - Services in Action**
 The students are asked to access, on a given portal, the page containing the data set (i.e. "owner", "maps visualisation", "metadata") of a given map and then to download this same data set. The students are then asked to answer the following questions: who has the data? Is the data duplicated for each geo-portal? Who maintains the data and how is this data updated on all 3 geo-portals ? See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_06_Lecture_Web_services.html#/4
 
-* **Activity 1.2 - Types of web services**
+* **Activity 1.2 - Lecture - Types of web services**
 
-**Lecture**: In this teaching activity, the teacher will introduce and explain the different categories of web services: view services (WMS), download services (features WFS, coverages WCS), transformation services (WPS, processing), discovery services (CSW, Catalogue). For each category, a short description and explanation will be given.  Examples will be provided. See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
+In this teaching activity, the teacher will introduce and explain the different categories of web services: view services (WMS), download services (features WFS, coverages WCS), transformation services (WPS, processing), discovery services (CSW, Catalogue). For each category, a short description and explanation will be given.  Examples will be provided. See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
+
+* **Activity 1.3 - Case study Project - Types of web services**
+
+In groups, students are asked to formulate a problem statement that can be addressed by geospatial web services
 
 ### Learning unit 2 - View services
 * **Activity 2.1 - TITLE**: Description
