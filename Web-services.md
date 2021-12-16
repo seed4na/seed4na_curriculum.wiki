@@ -1,6 +1,6 @@
 ## Description
 
-Network services deal with interfaces in place for sharing, discovering, transforming, viewing and downloading spatial data and/or benefitting from spatial data and associated e-commerce services. 
+Web services deal with interfaces in place for sharing, discovering, transforming, viewing and downloading spatial data and/or benefitting from spatial data and associated e-commerce services. 
 
  Main categories of services :
 * Discovery services (CSW, Catalogue): Allow users to search and find data sets and services based on metadata information;  
