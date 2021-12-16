@@ -6,11 +6,17 @@ Web services deal with interfaces in place for sharing, discovering, transformin
 
  Main categories of services :
 * **Discovery services (CSW, Catalogue)**: Allow users to search and find data sets and services based on metadata information;  
+
 ![](https://github.com/LisLacKUL/mesimages/blob/main/CSW.png)
+
 * **View services (WMS)**: Allow to view (i.e. display, navigate, zoom in/out, pan, or overlay ) data sets and display associated metadata;
+
 ![](https://github.com/LisLacKUL/mesimages/blob/main/WebMapServices.png)
+
 * **Download services (features WFS, coverages WCS)**: Allow the creation of an accessible copy of the  spatial data sets (or parts of it);
+
 ![](https://github.com/LisLacKUL/mesimages/blob/main/CSW.png)
+
 * **Transformation services (WPS, processing)**: Allow spatial data sets to be transformed (e.g.: for interoperability). 
 
 
