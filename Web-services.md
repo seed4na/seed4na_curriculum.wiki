@@ -47,19 +47,23 @@ In this teaching activity, the teacher will introduce and explain the different 
 In groups, students are asked to formulate a problem statement that can be addressed by geospatial web services
 
 ### Learning unit 2 - View services
-* **Activity 2.1 - TITLE**: Description
+* **Activity 2.1 - View services-Discovery activities**:
 **@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/41
 
-* **Activity 2.2 - TITLE**: Description
+* **Activity 2.2 - ** View services - Hands-on exercise **
+
+Students try to publish standardized map services, e.g. WMS, using open-source software like GeoServer. Then Students develop a web map client that communicates with a Web map server using WMS. 
 
 ### Learning unit 3 - Download services
-* **Activity 3.1 - TITLE**: Description
-**@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/43
+* **Activity 3.1 - Download services-Discovery activities**: 
+Students are asked to download data from WFS in national SDI and analyse references to standards
 
-* **Activity 3.2 - TITLE**: Description
+* **Activity 3.2 - - Download services- Group discussion**: 
+Group discussion on the use of standards in downloaded data
 
 ### Learning unit 4 - Catalogue services
 * **Activity 4.1 - TITLE**: Description
+Students are asked to download metadata from the national SDI's catalogue and inspect the data quality information
 
 * **Activity 4.2 - TITLE**: Description
 
