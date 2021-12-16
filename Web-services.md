@@ -42,28 +42,21 @@ The students are asked to access, on a given portal, the page containing the dat
 
 In this teaching activity, the teacher will introduce and explain the different categories of web services: view services (WMS), download services (features WFS, coverages WCS), transformation services (WPS, processing), discovery services (CSW, Catalogue). For each category, a short description and explanation will be given.  Examples will be provided. See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
 
-* **Activity 1.3 - Case study Project - Types of web services**
-
-In groups, students are asked to formulate a problem statement that can be addressed by geospatial web services
+* **Activity 1.3 - Case study Project - Types of web services** : In groups, students are asked to formulate a problem statement that can be addressed by geospatial web services
 
 ### Learning unit 2 - View services
 * **Activity 2.1 - View services-Discovery activities**:
 **@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/41
 
-* **Activity 2.2 - ** View services - Hands-on exercise **
-
-Students try to publish standardized map services, e.g. WMS, using open-source software like GeoServer. Then Students develop a web map client that communicates with a Web map server using WMS. 
+* **Activity 2.2 - ** View services - Hands-on exercise **: Students try to publish standardized map services, e.g. WMS, using open-source software like GeoServer. Then Students develop a web map client that communicates with a Web map server using WMS. 
 
 ### Learning unit 3 - Download services
-* **Activity 3.1 - Download services-Discovery activities**: 
-Students are asked to download data from WFS in national SDI and analyse references to standards
+* **Activity 3.1 - Download services-Discovery activities**: Students are asked to download data from WFS in national SDI and analyse references to standards
 
-* **Activity 3.2 - - Download services- Group discussion**: 
-Group discussion on the use of standards in downloaded data
+* **Activity 3.2 - Download services- Group discussion**: Group discussion on the use of standards in downloaded data
 
 ### Learning unit 4 - Catalogue services
-* **Activity 4.1 - TITLE**: Description
-Students are asked to download metadata from the national SDI's catalogue and inspect the data quality information
+* **Activity 4.1 - Download services -Discovery activities**: Students are asked to download metadata from a catalogue (e.g. http://earthexplorer.usgs.gov/) and inspect the data quality information
 
 * **Activity 4.2 - TITLE**: Description
 
