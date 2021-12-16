@@ -2,11 +2,17 @@
 
 Web services deal with interfaces in place for sharing, discovering, transforming, viewing and downloading spatial data and/or benefitting from spatial data and associated e-commerce services. 
 
+![](https://github.com/LisLacKUL/mesimages/blob/main/Services01.png)
+
  Main categories of services :
-* Discovery services (CSW, Catalogue): Allow users to search and find data sets and services based on metadata information;  
-* View services (WMS): Allow to view (i.e. display, navigate, zoom in/out, pan, or overlay ) data sets and display associated metadata;
-* Download services (features WFS, coverages WCS): Allow the creation of an accessible copy of the  spatial data sets (or parts of it);
-* Transformation services (WPS, processing): Allow spatial data sets to be transformed (e.g.: for interoperability). 
+* **Discovery services (CSW, Catalogue)**: Allow users to search and find data sets and services based on metadata information;  
+![](https://github.com/LisLacKUL/mesimages/blob/main/CSW.png)
+* **View services (WMS)**: Allow to view (i.e. display, navigate, zoom in/out, pan, or overlay ) data sets and display associated metadata;
+![](https://github.com/LisLacKUL/mesimages/blob/main/WebMapServices.png)
+* **Download services (features WFS, coverages WCS)**: Allow the creation of an accessible copy of the  spatial data sets (or parts of it);
+![](https://github.com/LisLacKUL/mesimages/blob/main/CSW.png)
+* **Transformation services (WPS, processing)**: Allow spatial data sets to be transformed (e.g.: for interoperability). 
+
 
 
 ## Learning outcomes
@@ -35,20 +41,16 @@ Web services deal with interfaces in place for sharing, discovering, transformin
 ## Teaching activities
 
 ### Learning unit 1 - What are web services?
-* **Activity 1.1 - Use case - Services in Action**
-The students are asked to access, on a given portal, the page containing the data set (i.e. "owner", "maps visualisation", "metadata") of a given map and then to download this same data set. The students are then asked to answer the following questions: who has the data? Is the data duplicated for each geo-portal? Who maintains the data and how is this data updated on all 3 geo-portals ? See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_06_Lecture_Web_services.html#/4
+* **Activity 1.1 - Use case - Services in Action** : The students are asked to access, on a given portal, the page containing the data set (i.e. "owner", "maps visualisation", "metadata") of a given map and then to download this same data set. The students are then asked to answer the following questions: who has the data? Is the data duplicated for each geo-portal? Who maintains the data and how is this data updated on all 3 geo-portals ? See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_06_Lecture_Web_services.html#/4
 
-* **Activity 1.2 - Lecture - Types of web services**
-
-In this teaching activity, the teacher will introduce and explain the different categories of web services: view services (WMS), download services (features WFS, coverages WCS), transformation services (WPS, processing), discovery services (CSW, Catalogue). For each category, a short description and explanation will be given.  Examples will be provided. See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
+* **Activity 1.2 - Lecture - Types of web services** : In this teaching activity, the teacher will introduce and explain the different categories of web services: view services (WMS), download services (features WFS, coverages WCS), transformation services (WPS, processing), discovery services (CSW, Catalogue). For each category, a short description and explanation will be given.  Examples will be provided. See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
 
 * **Activity 1.3 - Case study Project - Types of web services** : In groups, students are asked to formulate a problem statement that can be addressed by geospatial web services
 
 ### Learning unit 2 - View services
-* **Activity 2.1 - View services-Discovery activities**:
-**@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/41
+* **Activity 2.1 - View services-Case Study**: Students evaluate different WMS/WFS setups and discuss how they use the introduced standards.
 
-* **Activity 2.2 - ** View services - Hands-on exercise **: Students try to publish standardized map services, e.g. WMS, using open-source software like GeoServer. Then Students develop a web map client that communicates with a Web map server using WMS. 
+* **Activity 2.2 - View services - Hands-on exercise**: Students try to publish standardized map services, e.g. WMS, using open-source software like GeoServer. Then Students develop a web map client that communicates with a Web map server using WMS. 
 
 ### Learning unit 3 - Download services
 * **Activity 3.1 - Download services-Discovery activities**: Students are asked to download data from WFS in national SDI and analyse references to standards
@@ -57,7 +59,3 @@ In this teaching activity, the teacher will introduce and explain the different 
 
 ### Learning unit 4 - Catalogue services
 * **Activity 4.1 - Download services -Discovery activities**: Students are asked to download metadata from a catalogue (e.g. http://earthexplorer.usgs.gov/) and inspect the data quality information
-
-* **Activity 4.2 - TITLE**: Description
-
-
