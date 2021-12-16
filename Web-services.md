@@ -10,10 +10,11 @@ Network services deal with interfaces in place for sharing, discovering, transfo
 
 
 ## Learning outcomes
-* LO1 
-* LO2 
-* LO3 
-* LO4 
+
+* Identify and describe the concepts and main characteristics of web services
+* List and describe the specifications of the OGC standard for web services
+* Identify some examples of WMS/WFS Clients/Servers
+* Identify and describe the performance and capacity guidelines  and some test tools/suites
 
 
 ## Teaching material
@@ -34,7 +35,7 @@ The students are asked to access, on a given portal, the page containing the dat
 
 * **Activity 1.2 - Types of web services**
 
-**@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
+**Lecture**: In this teaching activity, the teacher will introduce and explain the different categories of web services: view services (WMS), download services (features WFS, coverages WCS), transformation services (WPS, processing), discovery services (CSW, Catalogue). For each category, a short description and explanation will be given.  Examples will be provided. See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_01_Lecture_General_Introduction_SDI.html#/40
 
 ### Learning unit 2 - View services
 * **Activity 2.1 - TITLE**: Description
