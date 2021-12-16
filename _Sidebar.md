@@ -13,3 +13,12 @@
 * SDI in Practice
 * Metadata
 * Web services
+
+**Teaching and learning**
+* Active teaching
+* Curriculum design
+* Learning objectives
+* Teaching methods
+* Teaching context
+* SDI/EO Education in Europe
+* SDI/EO Education in North Africa
