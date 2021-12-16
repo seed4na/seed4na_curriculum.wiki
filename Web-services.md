@@ -30,8 +30,7 @@ Network services deal with interfaces in place for sharing, discovering, transfo
 
 ### Learning unit 1 - What are web services?
 * **Activity 1.1 - Use case - Services in Action**
-
-**@LISA** See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_06_Lecture_Web_services.html#/4
+The students are asked to access, on a given portal, the page containing the data set (i.e. "owner", "maps visualisation", "metadata") of a given map and then to download this same data set. The students are then asked to answer the following questions: who has the data? Is the data duplicated for each geo-portal? Who maintains the data and how is this data updated on all 3 geo-portals ? See: https://eo4geocourses.github.io/KULeuven_Technical-Introduction-to-SDI/index_06_Lecture_Web_services.html#/4
 
 * **Activity 1.2 - Types of web services**
 
