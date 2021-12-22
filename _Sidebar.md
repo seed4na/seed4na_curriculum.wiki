@@ -13,7 +13,7 @@
 * [SDI in practice](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-in-Practice)
 * [Metadata](https://github.com/seed4na/seed4na_curriculum/wiki/Metadata)
 * [Web services](https://github.com/seed4na/seed4na_curriculum/wiki/Web-services)
-* [SDI in North Africa](https://github.com/seed4na/seed4na_curriculum/wiki/Web-services)
+* [SDI in North Africa](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-in-North-Africa)
 
 **Teaching and learning**
 * Active teaching
