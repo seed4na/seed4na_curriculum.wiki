@@ -9,10 +9,10 @@
 * [SDI Governance](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-Governance)
 * [SDI Assessment](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-Assessment)
 * [Web services](https://github.com/seed4na/seed4na_curriculum/wiki/Web-services)
-* SDI Funding
-* SDI in Practice
-* Metadata
-* Web services
+* [SFI Funding](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-Funding)
+* [SDI in practice](https://github.com/seed4na/seed4na_curriculum/wiki/SDI-in-Practice)
+* [Metadata](https://github.com/seed4na/seed4na_curriculum/wiki/Metadata)
+* [Web services](https://github.com/seed4na/seed4na_curriculum/wiki/Web-services)
 
 **Teaching and learning**
 * Active teaching
