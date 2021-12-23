@@ -27,11 +27,11 @@ SDI in practice deals with the different uses and applications (social services,
 
 * **Webinar**
 
-* Location Enabled Public Services (https://www.youtube.com/watch?v=WwJ_P2-A0Tw)
-* Geospatial for Digital Government Transformation (https://www.youtube.com/watch?v=qV8WXiDracY)
-* Fast disaster response – satellite technologies for surface displacement monitoring (https://www.youtube.com/watch?v=meUPDWmomQE) 
-* Geospatially enabled modelling, simulation and prediction (https://www.youtube.com/watch?v=orq_B-9V8G4)
-* Geospatial Technology and Public Participation (https://www.youtube.com/watch?v=oRWHnxRkgQ0)
+1. Location Enabled Public Services (https://www.youtube.com/watch?v=WwJ_P2-A0Tw)
+2. Geospatial for Digital Government Transformation (https://www.youtube.com/watch?v=qV8WXiDracY)
+3. Fast disaster response – satellite technologies for surface displacement monitoring (https://www.youtube.com/watch?v=meUPDWmomQE) 
+4. Geospatially enabled modelling, simulation and prediction (https://www.youtube.com/watch?v=orq_B-9V8G4)
+5. Geospatial Technology and Public Participation (https://www.youtube.com/watch?v=oRWHnxRkgQ0)
 
 
 ## Teaching activities
