@@ -32,7 +32,10 @@ In the past twenty years, many different SDI assessment frameworks have been dev
 
 ### Learning unit 1 - What is SDI performance?
 
-* **Reading and one-sentence summary** : Students are asked to read articles on and to produce, based on the reading, a one-sentence summary on SDI performance.
+* **Reading and one-sentence summary** : Students are asked to read articles on and to produce, based on the reading, a one-sentence summary on SDI performance.t
+
+* **Practical exercise** : Using the INSPIRE indicator trends (https://inspire-dashboard.eea.europa.eu/#/dashboard?url=%2Fdashboard%2Fapp%2Fkibana%3F%23%2Fdashboard%2F51ac5030-4b7a-11e7-8252-39a489cf507f%3F_g%3D(time:(from:now-5y,mode:quick,to:now))%26embed%3Dtrue) students are asked to compare performances of two countries. 
+![](https://github.com/LisLacKUL/mesimages/blob/main/InspireDashboard.PNG)
 
 ### Learning unit 2 - SDI performance management: why?
 
