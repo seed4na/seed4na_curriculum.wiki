@@ -19,10 +19,11 @@ SDI in practice deals with the different uses and applications (social services,
 * **Articles**
 
 1. Borges, K. A. D. V., & Sahay, S. (2000). GIS for the public sector: experiences from the city of Belo Horizonte, Brazil. Information Infrastructure and Policy, 6(3), 139-155.
-2. Sharma, Y. (2018). Application of Geographic Information System (GIS) in Education. International Journal Of Advanced Multidisciplinary Scientific Research (Ijamsr), 1(1), 23-27.
-3. Vancauwenberghe, G., Donker, F. W., & van Loenen, B. (2017). Business Models for Geographic Information. In GEOValue (pp. 109-140). CRC Press
-4. Zhu, X. (2016). GIS for environmental applications: a practical approach. Routledge.
-5. Keßler, C., Wilde, M. and Raubal, M. (2005) 'Using SDI-based public participation for conflict resolution', 11th EC-GI and GIS Workshop, Alghero: Sardinia.
+2. Keßler, C., Wilde, M. and Raubal, M. (2005) 'Using SDI-based public participation for conflict resolution', 11th EC-GI and GIS Workshop, Alghero: Sardinia.
+3. Sharma, Y. (2018). Application of Geographic Information System (GIS) in Education. International Journal Of Advanced Multidisciplinary Scientific Research (Ijamsr), 1(1), 23-27.
+4. Vancauwenberghe, G., Donker, F. W., & van Loenen, B. (2017). Business Models for Geographic Information. In GEOValue (pp. 109-140). CRC Press
+5. Zhu, X. (2016). GIS for environmental applications: a practical approach. Routledge.
+
 
 * **Webinar**
 
