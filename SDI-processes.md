@@ -1,5 +1,5 @@
 ## Description
-SDI processes Assessment is about
+SDI processes deals with how SDI data and components can be used to support the work processes of government –and other –organizations
 
 ## Learning outcomes
 
