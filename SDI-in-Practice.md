@@ -1,6 +1,6 @@
 ## Description
 
-SDI in practice deals with the different uses and applications (social services, public safety, economic development, environmental management, and national defence) of SDI whether by Government agencies and public authorities at local, national or supra-national levels and the private sectors as well as their evolution through time. The topic also encompasses the growing importance of public participation in both production and uses of data and its societal implications 
+SDI in practice deals with the different uses and applications (social services, public safety, economic development, environmental management, and national defence) of SDI whether by Government agencies and public authorities at local, national or supra-national levels and the private sectors as well as their evolution through time. The topic also encompasses the growing importance of public participation in both production and uses of data and its societal implications. 
 
 ## Learning outcomes
 
@@ -11,8 +11,8 @@ SDI in practice deals with the different uses and applications (social services,
 * Discuss about open data and data sharing and public/private sector
 * Discuss over the changing role of the private sector in the use of geospatial information
 * Discuss ways of working with crowdsourcing in education and research
-* Discuss legal aspects of access to environmental data, global change/warming or sustainable development (regional, national, global) in conjunction to society.
-* Discuss the role of public, private sector and citizens in facilitating geospatial information for a specific topic.
+* Discuss legal aspects of access to environmental data, global change/warming or sustainable development (regional, national, global) in conjunction to society
+* Discuss the role of public, private sector and citizens in facilitating geospatial information for a specific topic
 
 ## Teaching material
 
@@ -23,12 +23,18 @@ SDI in practice deals with the different uses and applications (social services,
 3. Vancauwenberghe, G., Donker, F. W., & van Loenen, B. (2017). Business Models for Geographic Information. In GEOValue (pp. 109-140). CRC Press
 4. Zhu, X. (2016). GIS for environmental applications: a practical approach. Routledge.
 
+* **Webinar**
+
+* Location Enabled Public Services (https://www.youtube.com/watch?v=WwJ_P2-A0Tw)
+* Geospatial for Digital Government Transformation (https://www.youtube.com/watch?v=qV8WXiDracY)
+* Fast disaster response – satellite technologies for surface displacement monitoring (https://www.youtube.com/watch?v=meUPDWmomQE) 
+* Geospatially enabled modelling, simulation and prediction (https://www.youtube.com/watch?v=orq_B-9V8G4)
+* Geospatial Technology and Public Participation (https://www.youtube.com/watch?v=oRWHnxRkgQ0)
+
 * **Illustrations and documentations** 
 
 ## Teaching activities
-### Learning unit 1 - What is governance?
 
-* **Activity 3.2 - Brainstorm**
+* **Roleplay in-class presentation **:  In groups, students are assigned a role (government, international organization, company, citizen ...) and identify their possible SDI uses. Afterwards, students present their results and discuss/compare the differences with other groups.
 
-
-* **Activity 3.3 - Assignment**: 
+* **Reading and Class Discussion**: Based on the following literature ( Gregor Scott: Moving Beyond SDIs: Are We Ready to Take the Leap?, https://www.gwprime.geospatialworld.net/opinion/moving-beyond-sdis-are-we-ready-to-take-the-leap/) students discuss the future of SDI.
