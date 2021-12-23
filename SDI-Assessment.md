@@ -39,7 +39,7 @@ In the past twenty years, many different SDI assessment frameworks have been dev
 
 ### Learning unit 2 - SDI performance management: why?
 
-* **Role Play and class discussions** : In groups, students are assigned a role (government, international organization, company ...) and identify their assessment needs and necessary criteria depending on their role and their impacts on their activities (incl. errors or missing information impacts). Afterwards, students present their results and discuss/compare the differences with other groups. 
+* **Roleplay in-class presentation** : In groups, students are assigned a role (government, international organization, company ...) and identify their assessment needs and necessary criteria depending on their role and their impacts on their activities (incl. errors or missing information impacts). Afterwards, students present their results and discuss/compare the differences with other groups. 
 
 ### Learning unit 3 - Span of SDI performance
 
