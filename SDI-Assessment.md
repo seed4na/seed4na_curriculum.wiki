@@ -20,8 +20,9 @@ In the past twenty years, many different SDI assessment frameworks have been dev
 * **Illustrations and documentations**: Presentation of the assessment criteria established by the INSPIRE directive. 
 
 ![](https://github.com/LisLacKUL/mesimages/blob/main/INSPIRE1.PNG)
-
 ![](https://github.com/LisLacKUL/mesimages/blob/main/INSPIRE2.PNG)
+
+
 * **Articles** 
 
 1. Crompvoets, J., Rajabifard, A., Van Loenen, B., & Fernández, T. D. (2008). A multi-view framework to assess SDIs. Wageningen University, RGI.
