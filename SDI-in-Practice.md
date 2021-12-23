@@ -36,6 +36,8 @@ SDI in practice deals with the different uses and applications (social services,
 
 ## Teaching activities
 
-* **Roleplay in-class presentation** :  In groups, students are assigned a role (government, international organization, company, citizen ...) and identify their possible SDI uses. Afterwards, students present their results and discuss/compare the differences with other groups.
+* **Roleplay in-class presentation**:  In groups, students are assigned a role (government, international organization, company, citizen ...) and identify their possible SDI uses. Afterwards, students present their results and discuss/compare the differences with other groups.
+
+* **Case Study - Student Presentation**: Students are asked to find and prepare (at home) a 5/10 minutes presentation on one specific case of use of SDI (climate change, conflict resolution, smart cities ...) and to discuss it in class. 
 
 * **Reading and Class Discussion**: Based on the following literature ( Gregor Scott: Moving Beyond SDIs: Are We Ready to Take the Leap?, https://www.gwprime.geospatialworld.net/opinion/moving-beyond-sdis-are-we-ready-to-take-the-leap/) students discuss the future of SDI.
