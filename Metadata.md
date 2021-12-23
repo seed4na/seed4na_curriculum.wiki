@@ -2,7 +2,9 @@
 
 Existing for every product, metadata deals with data associated information answering the following questions: What is the (information) product about? What is inside and what does it consist of (in the description or list of elements/ingredients)? To whom I can direct my questions or complaints (name, address, e-mail)? How does it look like (visuals)? Is it old or current (dates)? What is the quality (through the dates, the composition …). How can I use it: what is the purpose (e.g. the soup is not good for plants)
 In the context of SDI metadata are meant to answer the following questions : 
-“Does a dataset on a specific topic exist (‘what’)?”, “For a specific place (‘where’)?”, “For a specific date or period (‘when’)?” and “A point of contact to learn more about or order the dataset. Metadata should be stored with the data and might be stored in a catalogue.
+`“Does a dataset on a specific topic exist (‘what’)?”`, `“For a specific place (‘where’)?”`, `“For a specific date or period (‘when’)?”` and `“Is there a point of contact to learn more about or order the dataset (‘who’)`. 
+
+Metadata should be stored with the data and might be stored in a catalogue.
 
 Medadata are subject to the respect of certain standards which can vary depending on the community.
 
@@ -15,7 +17,7 @@ Medadata are subject to the respect of certain standards which can vary dependin
 
 ## Teaching material
 
-**Presentation on metadata:** this presentation consists of a series of slides on 1) what metadata is (definitions and uses), 2) type of metadata 3) storage of metadata 3) Metadata Schema 4) Norms and standards for metadata
+**Presentation on metadata:** this presentation consists of a series of slides on 1) what metadata is (definitions and uses), 2) type of metadata 3) storage of metadata 3) Metadata Schema 4) Norms and standards for metadata.
 
 **Illustrations and documentations** of metadata catalogues such as ArcGIS visualization. 
 
