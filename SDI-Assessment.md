@@ -14,17 +14,39 @@ In the past twenty years, many different SDI assessment frameworks have been dev
 
 
 ## Teaching material
-* Material 1
-* Material 2
 
+* **Presentation on SDI assessment**: this presentation consists of a series of slides on 1) Why SDI assessment is important, 2) assessment criteria 3) Span of performance 4) The depth of performance. 
+
+* **Illustrations and documentations**: Presentation of the assessment criteria established by the INSPIRE directive. 
+
+![](https://github.com/LisLacKUL/mesimages/blob/main/INSPIRE1.PNG)
+
+![](https://github.com/LisLacKUL/mesimages/blob/main/INSPIRE2.PNG)
+* **Articles** 
+
+1. Crompvoets, J., Rajabifard, A., Van Loenen, B., & Fernández, T. D. (2008). A multi-view framework to assess SDIs. Wageningen University, RGI.
+2. Giff, G. A., & Crompvoets, J. (2008). Performance indicators a tool to support spatial data infrastructure assessment. Computers, Environment and Urban Systems, 32(5), 365-376.
+3. Vancauwenberghe, G., Valečkaitė, K., Van Loenen, B., & Donker, F. W. (2018). Assessing the Openness of Spatial Data Infrastructures (SDI): Towards a Map of Open SDI. International Journal of Spatial Data Infrastructures Research, 13, 88-100.
 
 ## Teaching activities
 
 ### Learning unit 1 - What is SDI performance?
 
+* **Reading and one-sentence summary** : Students are asked to read articles on and to produce, based on the reading, a one-sentence summary on SDI performance.
+
 ### Learning unit 2 - SDI performance management: why?
 
+* **Role Play and class discussions** : In groups, students are assigned a role (government, international organization, company ...) and to identify their assessment needs and necessary criteria depending on their role and their impacts on their activities (incl. errors or missing information impacts). Afterwards, students present their results and discuss/compare the differences with other groups. 
+
 ### Learning unit 3 - Span of SDI performance
+
+* **Group discussions**: In groups, students are asked to identify and differentiate, on a given case, the following elements: Input (readiness), output (data), outcome (use), impact. 
+
+![](https://github.com/LisLacKUL/mesimages/blob/main/Critaria1.PNG)
+
+* **Group presentation**: In groups, students are asked to present and compare different ways of assessing SDI performance and to compare the result for a given case. 
+
+![](https://github.com/LisLacKUL/mesimages/blob/main/Critera2.PNG)
 
 ### Learning unit 4 - Depth of SDI performance
 
